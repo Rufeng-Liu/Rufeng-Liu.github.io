@@ -18,9 +18,8 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a PhD candidate in the [Department of Statistics](https://stat.fsu.edu/) at Florida State University. 
+I am a Postdoctoral Research Fellow in the [Department of Statistics and Data Science](https://www.stat.nus.edu.sg/) at the National University of Singapore, where I work with Professor [Linda S. L. Tan](https://blog.nus.edu.sg/lindatan/).
 
-My advisor is Professor [Andrés Felipe Barrientos](https://anfebar.github.io/). 
+I earned my PhD in the [Department of Statistics](https://stat.fsu.edu/) at Florida State University, where I was advised by Professor [Andrés Felipe Barrientos](https://anfebar.github.io/).
 
-My research interests include Bayesian Methodology, Nonparametric Inference, Model/Variable Selection, Spatio-temporal Statistics, Variational Inference, Statistical Computing, Bayesian Optimization, and Bayesian Machine/Deep Learning.
-
+My research interests include Bayesian Methodology, Nonparametric Inference, Model/Variable Selection, Bayesian Optimization, Spatio-temporal Statistics, Variational Inference, Data Assimilation, Statistical Machine Learning, and Statistical Computing.
