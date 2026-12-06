@@ -90,7 +90,7 @@ medium_username: # your Medium username
 orcid_id: # your ORCID ID
 osf_id: # your OSF ID
 pinterest_id: # your pinterest id
-publons_id: # your ID on Publons
+lons_id: # your ID on lons
 quora_username: # your Quora username
 research_gate_profile: # your profile on ResearchGate
 scholar_userid: # your Google Scholar ID
@@ -309,8 +309,8 @@ display_tags: ["Bayesian-model/variable-selection", "Optimization", "Variational
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [ ]
-  first_name: [ ]
+  last_name: [Liu]
+  first_name: [Rufeng]
 
   style: apa
   locale: en
